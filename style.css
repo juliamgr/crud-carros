@@ -21,7 +21,7 @@ header {
     display: flex;
     align-items: center;
     justify-content: center;
-    color: white;
+    color: rgb(177, 175, 175);
     font-size: 30px;
     font-weight: bold;
 }
